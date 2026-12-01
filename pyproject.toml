@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orion-qq-notifier"
+version = "0.1.0"
+description = "Internal group notification receiver for Orion and QQ Bot"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["waitress>=3.0.1,<4"]
+
+[project.scripts]
+orion-qq-notifier = "qqnotifier.__main__:main"
+
+[tool.setuptools]
+packages = ["qqnotifier"]
+
+[tool.mypy]
+check_untyped_defs = true
+ignore_missing_imports = true
